@@ -2,7 +2,7 @@
 
 A Smart Drainage Monitoring System is an electronic-based system designed to monitor the water level inside drainage systems and detect possible blockages or overflow conditions. It uses sensors and an Arduino microcontroller to continuously monitor drainage conditions and provide alerts when the water level becomes critical.
 
-Working Principle
+📌Working Principle
 
 Ultrasonic sensors measure the water level inside the drainage system.
 
@@ -20,7 +20,7 @@ Red LED: High water level or overflow warning.
 The LCD displays the current drainage status.
 
 
-Main Components
+📌Main Components
 
 Arduino Uno
 
@@ -45,7 +45,7 @@ Jumper Wires
 Power Supply
 
 
-Advantages
+📌Advantages
 
 Provides early flood warnings.
 
@@ -60,7 +60,7 @@ Low-cost and easy-to-build prototype.
 Reduces the need for continuous manual inspection.
 
 
-Applications
+📌Applications
 
 Urban drainage systems.
 
@@ -73,6 +73,6 @@ Flood-prone areas.
 Rainwater management systems.
 
 
-Conclusion
+📌Conclusion
 
 The Smart Drainage Monitoring System provides an effective way to monitor drainage conditions using sensors and an Arduino. It helps identify rising water levels and provides timely alerts to reduce the risk of flooding and improve drainage management.
